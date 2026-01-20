@@ -1,0 +1,33 @@
+Center the whole page content
+#_IDGenPage {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 5rem;
+}
+
+/* Card-like container */
+#_IDGenSimpleForm1 {
+    width: 100%;
+    max-width: 650px;
+    background-color: #e4e4e4;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Center buttons */
+#_IDGenHBox {
+    margin-top: 1.5rem;
+}
+
+/* Checkbox spacing */
+#_IDGenCheckBox {
+    margin-top: 0.5rem;
+}
+
+
+.sapUiFormResGrid>div {
+    padding: 5rem 0.75rem;
+    box-sizing: border-box;
+}

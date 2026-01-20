@@ -1,0 +1,52 @@
+<mvc:View controllerName="project1.controller.z_sauav_project1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:core="sap.ui.core">
+    <Page id="_IDGenPage" title="Student Registration Form">
+        <content >
+
+            <f:SimpleForm id="_IDGenSimpleForm1" layout="ResponsiveGridLayout" editable="true" width="100%">
+
+                <Label id="_IDGenLabel" text="Student Name"/>
+                <Input id="_IDGenInput" placeholder="Enter student name"/>
+
+                <Label id="_IDGenLabel1" text="Email"/>
+                <Input id="_IDGenInput1" type="Email" placeholder="Enter email"/>
+
+                <Label id="_IDGenLabel2" text="Mobile Number"/>
+                <Input id="_IDGenInput2" type="Tel" placeholder="Enter mobile number"/>
+
+                <Label id="_IDGenLabel3" text="Gender"/>
+                <Select id="_IDGenSelect">
+                    <items>
+                        <core:Item id="_IDGenItem" key="M" text="Male"/>
+                        <core:Item id="_IDGenItem1" key="F" text="Female"/>
+                        <core:Item id="_IDGenItem2" key="O" text="Other"/>
+                    </items>
+                </Select>
+
+                <Label id="_IDGenLabel4" text="Course"/>
+                <Input id="_IDGenInput3" placeholder="Enter course"/>
+
+                <Label id="_IDGenLabel5" text="Date of Birth"/>
+                <DatePicker id="_IDGenDatePicker" placeholder="Select DOB"/>
+
+                <Label id="_IDGenLabel7" text="Subject"/>
+
+                <CheckBox id="_IDGenCheckBox1" text="SAP" selected="false"/>
+                <CheckBox id="_IDGenCheckBox5" text="TOC" selected="false"/>
+                <CheckBox id="_IDGenCheckBox4" text="DAA" selected="false"/>
+                <CheckBox id="_IDGenCheckBox2" text="EJP" selected="false"/>
+                <CheckBox id="_IDGenCheckBox3" text="MATH" selected="false"/>
+
+            </f:SimpleForm>
+
+            <HBox id="_IDGenHBox" justifyContent="Center" class="sapUiSmallMarginTop">
+                <Button id="_IDGenButton" text="Submit" type="Emphasized"/>
+                <Button id="_IDGenButton1" text="Reset" class="sapUiSmallMarginBegin"/>
+            </HBox>
+
+        </content>
+    </Page>
+</mvc:View>
