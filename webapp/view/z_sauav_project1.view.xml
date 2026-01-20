@@ -3,49 +3,45 @@
     xmlns="sap.m"
     xmlns:f="sap.ui.layout.form"
     xmlns:core="sap.ui.core">
-    <Page id="_IDGenPage" title="Student Registration Form">
-        <content >
+     <Page id="page" title="{i18n>title}">
+        <content>
 
-            <f:SimpleForm id="_IDGenSimpleForm1" layout="ResponsiveGridLayout" editable="true" width="100%">
+           
+            <VBox id="_IDGenVBox1" class="sapUiSmallMargin">
+                <Label id="_IDGenLabel" text="Enter Name" />
+                <Input
+                    id="nameInput"
+                    placeholder="Enter your name"
+                    submit="onSubmit" />
+            </VBox>
 
-                <Label id="_IDGenLabel" text="Student Name"/>
-                <Input id="_IDGenInput" placeholder="Enter student name"/>
+            
+            <VBox id="_IDGenVBox2" class="sapUiSmallMargin">
+                <Label id="_IDGenLabel1" text="Select Subjects" />
+                <CheckBox id="sap" text="SAP" />
+                <CheckBox id="aptitude" text="Aptitude" />
+                <CheckBox id="dsa" text="DSA" />
+                <CheckBox id="db" text="DB" />
+            </VBox>
 
-                <Label id="_IDGenLabel1" text="Email"/>
-                <Input id="_IDGenInput1" type="Email" placeholder="Enter email"/>
+            <!-- Gender -->
+            <VBox id="_IDGenVBox3" class="sapUiSmallMargin">
+                <Label id="_IDGenLabel2" text="Select Gender" />
+                <RadioButtonGroup id="genderGroup">
+                    <buttons>
+                        <RadioButton id="_IDGenRadioButton" text="Male" />
+                        <RadioButton id="_IDGenRadioButton1" text="Female" />
+                        <RadioButton id="_IDGenRadioButton2" text="Other" />
+                    </buttons>
+                </RadioButtonGroup>
+            </VBox>
 
-                <Label id="_IDGenLabel2" text="Mobile Number"/>
-                <Input id="_IDGenInput2" type="Tel" placeholder="Enter mobile number"/>
-
-                <Label id="_IDGenLabel3" text="Gender"/>
-                <Select id="_IDGenSelect">
-                    <items>
-                        <core:Item id="_IDGenItem" key="M" text="Male"/>
-                        <core:Item id="_IDGenItem1" key="F" text="Female"/>
-                        <core:Item id="_IDGenItem2" key="O" text="Other"/>
-                    </items>
-                </Select>
-
-                <Label id="_IDGenLabel4" text="Course"/>
-                <Input id="_IDGenInput3" placeholder="Enter course"/>
-
-                <Label id="_IDGenLabel5" text="Date of Birth"/>
-                <DatePicker id="_IDGenDatePicker" placeholder="Select DOB"/>
-
-                <Label id="_IDGenLabel7" text="Subject"/>
-
-                <CheckBox id="_IDGenCheckBox1" text="SAP" selected="false"/>
-                <CheckBox id="_IDGenCheckBox5" text="TOC" selected="false"/>
-                <CheckBox id="_IDGenCheckBox4" text="DAA" selected="false"/>
-                <CheckBox id="_IDGenCheckBox2" text="EJP" selected="false"/>
-                <CheckBox id="_IDGenCheckBox3" text="MATH" selected="false"/>
-
-            </f:SimpleForm>
-
-            <HBox id="_IDGenHBox" justifyContent="Center" class="sapUiSmallMarginTop">
-                <Button id="_IDGenButton" text="Submit" type="Emphasized"/>
-                <Button id="_IDGenButton1" text="Reset" class="sapUiSmallMarginBegin"/>
-            </HBox>
+            <!-- Submit Button -->
+            <Button id="_IDGenButton"
+                text="Submit"
+                type="Emphasized"
+                class="sapUiSmallMargin"
+                press="onSubmit" />
 
         </content>
     </Page>
